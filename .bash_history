@@ -78,3 +78,8 @@ git commit -m "added readme"
 git log
 git status
 echo "Git Intro Project" > /root/git-intro/README.md 
+git add .
+git commit -m "added readme filling"
+git log
+git add /root/git-intro/.gitignore
+echo "*.log" > .gitignore
