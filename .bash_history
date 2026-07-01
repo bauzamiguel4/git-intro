@@ -73,3 +73,8 @@ echo "This is a test log" > test.log
 git status
 cd /git-intro
 mkdir git-intro
+git add .
+git commit -m "added readme"
+git log
+git status
+echo "Git Intro Project" > /root/git-intro/README.md 
